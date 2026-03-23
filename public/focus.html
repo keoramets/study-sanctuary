@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Setup</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="focus">
+<div class="page-shell">
+  <aside class="sidebar">
+    <div><div class="brand">Study Sanctuary</div><div class="brand-sub">The Digital Curator</div></div>
+    <nav class="nav-group">
+      <a class="nav-item" href="/workspace.html">Dashboard</a>
+      <a class="nav-item" href="/summary.html">Summaries</a>
+      <a class="nav-item" href="/flashcards.html">Flashcards</a>
+      <a class="nav-item" href="/quiz.html">Quizzes</a>
+      <a class="nav-item purple-active" href="/focus.html">Focus</a>
+    </nav>
+    <a class="primary-btn" href="/create.html">New Project</a>
+    <div style="margin-top:auto" class="nav-group"><a class="nav-item" href="#">Settings</a><a class="nav-item" href="#">Help</a></div>
+  </aside>
+  <main class="main">
+    <div class="topbar"><div class="brand">Focus Setup</div><nav class="topnav"><a href="/index.html">Home</a><a href="/projects.html">Projects</a><a href="#">Insights</a><a class="active" href="/focus.html">Focus Setup</a></nav><div class="top-icons"><span>🔔</span><span>⚙️</span><div class="avatar"></div></div></div>
+    <section class="focus-grid">
+      <div class="card focus-box">
+        <h2 style="margin-top:0;">Privacy-First Focus</h2>
+        <p style="color:#687588;line-height:1.8;font-size:18px;">Our computer vision engine operates entirely on your local device. No video or images ever leave your computer. We only store numerical focus labels to help students notice patterns over time.</p>
+        <div class="kpi-row"><span class="kpi-pill" style="background:#dff1ff;color:#0f6ea8;">Local Processing</span><span class="kpi-pill" style="background:#dff6ea;color:#168552;">No Recordings</span></div>
+      </div>
+      <div class="card focus-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><div style="font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#6f7784;font-weight:800;">Live Calibration</div><div style="color:#168552;font-weight:800;">● Vision Engine Active</div></div>
+        <div class="focus-cam">
+          <img src="/images/focus-camera-placeholder.png" alt="camera placeholder" onerror="this.style.display='none'" />
+          <div class="detect-pill-group"><div id="recentFocusLabel" class="detect-pill">Detected: Focused</div><div class="detect-pill" style="background:rgba(245,122,142,.75);">Tired</div><div class="detect-pill" style="background:rgba(148,244,188,.75);">Happy</div></div>
+        </div>
+        <div style="margin-top:14px;color:#6d7785;">Calibration score: <strong style="color:var(--purple)">98%</strong> accurate</div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Tracking Controls</h3>
+        <div class="controls-row"><strong>Active Tracking</strong><div class="toggle"></div></div>
+        <div style="color:#687588;margin-top:4px;">Enable webcam-based focus detection</div>
+        <div style="margin-top:28px;font-weight:700;">Logging Frequency</div>
+        <div class="controls-row"><span class="kpi-pill">Every 30s</span><span class="kpi-pill" style="background:var(--purple);color:white;">Every 1m</span><span class="kpi-pill">Every 5m</span></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Recent Focus Sessions</h3>
+        <div class="timeline"><div class="timeline-line"><span class="timeline-dot purple" style="left:0%"></span><span class="timeline-dot purple" style="left:18%"></span><span class="timeline-dot red" style="left:40%"></span><span class="timeline-dot blue" style="left:62%"></span><span class="timeline-dot purple" style="left:82%"></span></div><div class="timeline-labels"><span>09:00</span><span>09:45</span><span>10:15</span><span>10:45</span><span>11:00</span><span>Now</span></div></div>
+      </div>
+    </section>
+    <section class="card how-grid" style="margin-top:24px;">
+      <div>
+        <h2 style="font-size:48px;margin-top:0;color:var(--purple);">How it Works</h2>
+        <p style="color:#687588;line-height:1.8;font-size:18px;">Use posture, gaze direction, and simple expression cues to map your study rhythm. This page is where the student learns what the feature does, tests expressions, and decides whether to enable or disable it.</p>
+        <div class="controls-row"><button class="primary-btn">Start Camera Test</button><button class="secondary-btn">Disable Focus Tracking</button></div>
+      </div>
+      <div class="card soft-blue" style="box-shadow:none;min-height:260px;display:grid;place-items:center;">Example face scan / webcam test area</div>
+    </section>
+  </main>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>

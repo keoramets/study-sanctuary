@@ -1,0 +1,19 @@
+{
+  "name": "study-sanctuary",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI study assistant with Ollama, Express, SQLite, and a pastel UI inspired by provided mockups.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "db:init": "node data/init-db.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "pdf-parse": "^1.1.1"
+  }
+}

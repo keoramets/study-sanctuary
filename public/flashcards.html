@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcards</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="flashcards">
+<div class="page-shell">
+  <aside class="sidebar">
+    <div><div class="brand">Study Sanctuary</div><div class="brand-sub">The Digital Curator</div></div>
+    <nav class="nav-group">
+      <a class="nav-item" href="/summary.html">Summaries</a>
+      <a class="nav-item active" href="/flashcards.html">Flashcards</a>
+      <a class="nav-item" href="/quiz.html">Quizzes</a>
+      <a class="nav-item" href="/focus.html">Focus</a>
+    </nav>
+    <div style="margin-top:auto" class="nav-group">
+      <a class="nav-item" href="#">Help Center</a>
+      <a class="nav-item" href="#">Log Out</a>
+    </div>
+  </aside>
+  <main class="main flash-layout">
+    <div class="deck-top"><div><div style="color:var(--purple);font-weight:800;letter-spacing:.12em;text-transform:uppercase;">Workspace › <span data-course-name>Neuroscience 101</span></div><h1 style="font-size:64px;margin:10px 0;" data-project-name>Synaptic Plasticity</h1></div><div style="display:flex;align-items:center;gap:12px;"><div class="avatar"></div><div class="avatar"></div><button class="secondary-btn">Edit Deck</button></div></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;color:#808796;font-weight:700;"><div id="cardProgress">Card 1 of 20</div><div>Mastery: 25%</div></div>
+    <div class="progress-bar"><div id="cardFill" class="progress-fill"></div></div>
+    <div id="flashcard" class="flashcard">Generate flashcards first, then click this card to flip it.</div>
+    <div class="flash-controls"><button id="prevCard" class="circle-btn">‹</button><button id="nextCard" class="primary-btn">Got it! Next Card →</button><button class="circle-btn pink-btn">Hard</button><button class="circle-btn">⤮</button></div>
+    <div class="session-grid">
+      <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;"><h3 style="margin:0;">Session Insights</h3><div class="badge" style="background:#dff6ea;color:#168552;">Active Study</div></div><div class="stat-boxes"><div class="stat-box"><div class="mini">Time</div><div class="big">12:45</div></div><div class="stat-box"><div class="mini">Streak</div><div class="big">14</div></div><div class="stat-box"><div class="mini">Accuracy</div><div class="big" style="color:#168552;">88%</div></div></div></div>
+      <div class="card tip-card"><h3 style="margin-top:0;">Curator's Tip</h3><p>You seem to be struggling with synapses. Should I generate a visual summary for this concept?</p><button class="ghost-btn">Yes, explain visually</button></div>
+    </div>
+  </main>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>

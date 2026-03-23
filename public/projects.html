@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+<div class="page-shell">
+  <aside class="sidebar">
+    <div>
+      <div class="brand">Study Sanctuary</div>
+      <div class="brand-sub">The Digital Curator</div>
+    </div>
+    <nav class="nav-group">
+      <a class="nav-item" href="/workspace.html">Dashboard</a>
+      <a class="nav-item purple-active" href="/projects.html">Projects</a>
+      <a class="nav-item" href="/flashcards.html">Flashcards</a>
+      <a class="nav-item" href="/quiz.html">Quizzes</a>
+      <a class="nav-item" href="/focus.html">Focus</a>
+    </nav>
+    <a class="primary-btn" href="/create.html">+ New Project</a>
+    <div style="margin-top:auto" class="nav-group">
+      <a class="nav-item" href="#">Settings</a>
+      <a class="nav-item" href="#">Help</a>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="topbar">
+      <div>
+        <h1 class="page-title">Curated Projects</h1>
+        <div class="page-subtitle">Your digital repository of academic artifacts and synthesized knowledge.</div>
+      </div>
+      <div class="timer-pill"><div><div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;">Focus Session</div><div class="timer-time">25:00</div></div><button class="circle-btn">▶</button></div>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span>🔎</span><input placeholder="Search archives..." /></div>
+      <div class="filter-pill">Recently Edited</div>
+      <a class="primary-btn" href="/create.html">+ New Project</a>
+    </div>
+    <section id="projectsRoot" class="project-grid"></section>
+  </main>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>
