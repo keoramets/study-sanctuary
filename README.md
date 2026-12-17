@@ -1,61 +1,33 @@
-# Study Sanctuary Starter
+# Study Sanctuary
 
-This starter gives you:
-- HTML/CSS pages that visually follow your mockups
-- Express backend
-- SQLite database
-- Ollama integration for summary, flashcards, and quiz generation
-- PDF upload and text extraction
-- Quiz attempt saving
+[Preview the interface](https://keoramets.github.io/julius-portfolio-website/docs/demos/study-sanctuary/) · [Portfolio](https://keoramets.github.io/julius-portfolio-website/)
 
-## 1. Install prerequisites
+Turn course notes into summaries, flashcards and quizzes with a locally running language model. The public preview shows the landing page. Document processing and quiz history require the local server.
 
-### Node.js
-Install the current Node.js LTS line. As of March 2026, Node 24 "Krypton" is the active LTS line. [Node.js Releases](https://nodejs.org/en/about/previous-releases)
+![Study Sanctuary interface](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/69232b7c7c49d6488ba9e71ffbaf2413f948fc28/docs/previews/study-sanctuary.jpg)
 
-### Ollama
-Install Ollama and keep it running locally. The official install command on the Ollama download page is:
+## How it works
 
-```bash
-curl -fsSL https://ollama.com/install.sh | sh
-```
+1. Create a study project and upload a sample PDF.
+2. Express extracts the text and sends a prompt to Ollama on the local machine.
+3. Review a summary, practice flashcards or take a quiz. SQLite stores project data and quiz attempts.
 
-Then pull a model:
+The [server](server.js) handles uploads and API requests. [Ollama prompts](services/ollama.js) and [database access](services/db.js) are separate from the [browser interface](public/). The focus page is a UI prototype. Webcam detection is unfinished.
 
-```bash
+## Run locally
+
+Use Node.js 24, npm and [Ollama](https://ollama.com/). With Ollama running, run these commands from a fresh working copy.
+
+```sh
 ollama pull llama3.2
-```
-
-Recommended model choices:
-- `llama3.2` for the simplest CPU-friendly starter
-- `qwen2.5:7b-instruct` if you want a stronger text model with longer context
-- `mistral-small` if your machine is strong enough and you want better reasoning
-
-## 2. Install packages
-
-```bash
 npm install
-```
-
-## 3. Initialize the database
-
-```bash
 npm run db:init
-```
-
-## 4. Run the app
-
-```bash
 npm run dev
 ```
 
-Open:
+Open [localhost:3000](http://localhost:3000/). Check [API health](http://localhost:3000/api/health) if the interface cannot connect. Use sample documents and keep local databases and uploads out of commits.
 
-```text
-http://localhost:3000
-```
-
-## 5. Pages
+## Pages
 
 - `/index.html`
 - `/create.html`
@@ -65,7 +37,3 @@ http://localhost:3000
 - `/flashcards.html?project=1`
 - `/quiz.html?project=1`
 - `/focus.html?project=1`
-
-## 6. Important note
-
-The focus page UI is implemented, but the actual webcam emotion/focus detection is not yet wired in this starter. That should be added next with a browser-side face landmark library.
